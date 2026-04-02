@@ -1,1 +1,1 @@
-SELECT 'Created to test the functionality'
+SELECT 'Created to test the functionality here'

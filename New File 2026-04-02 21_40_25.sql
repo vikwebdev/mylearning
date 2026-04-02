@@ -1,0 +1,1 @@
+SELECT 'Created to test the functionality'
